@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Examples]]
-  * [[Find MSBuild]]
-  * [[Find VC]]
+  * [[_heading1]]
+  * [[_heading2]]
