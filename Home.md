@@ -1,4 +1,1 @@
-Welcome to the maestro-dev wiki!
-
-
-[[hello]]
+Welcome to the maestro-dev wiki!!
