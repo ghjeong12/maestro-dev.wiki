@@ -1,4 +1,4 @@
 * [[Home]]
-* [[Examples]]
+* [[Tutorial]]
   * [[_heading1]]
   * [[_heading2]]
